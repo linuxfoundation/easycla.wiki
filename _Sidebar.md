@@ -1,6 +1,9 @@
 1. Corporate
      * Test
 1. Project
+     * Test
+     * Test
 1. Contributor
-     * [Heading1](https://github.com/communitybridge/easycla/wiki/Project#heading-1)
-     * [Heading2](https://github.com/communitybridge/easycla/wiki/Project#heading-2)
+     * Test
+     * Test
+     * Test
