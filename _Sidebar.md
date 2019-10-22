@@ -2,5 +2,5 @@
      * Test
 1. Project
 1. Contributor
-     * [Contributor Docs](https://github.com/communitybridge/easycla/tree/master/docs)
-     * [Contributor Docs](https://github.com/communitybridge/easycla/tree/master/docs)
+     * [Heading1](https://github.com/communitybridge/easycla/wiki/Project#heading-1)
+     * [Heading2](https://github.com/communitybridge/easycla/wiki/Project#heading-2)
