@@ -1,1 +1,1 @@
-Welcome to the easycla wiki!
+Welcome to the EasyCLA wiki!
